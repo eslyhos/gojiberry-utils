@@ -17,7 +17,10 @@
 
       <div class="mb-3">
         <label class="form-label">Encryption Key</label>
-        <input type="text" id="encKey" class="form-control">
+        <div class="input-group">
+          <input type="text" id="encKey" class="form-control">
+          <button id="saveBtn" class="btn btn-secondary">Save</button>
+        </div>
       </div>
 
       <div class="mb-3">
@@ -26,16 +29,14 @@
       </div>
 
       <div class="d-flex gap-2">
-        <button id="saveBtn" class="btn btn-secondary">Save</button>
         <button id="decipherBtn" class="btn btn-primary">Decipher</button>
       </div>
-
-      <div id="message" class="mt-3"></div>
 
       <div class="mt-3">
         <label class="form-label">Decryption Result</label>
         <div id="result" class="form-control bg-white" style="min-height: 80px;"></div>
       </div>
+      <div id="message" class="mt-3"></div>
     </div>
   </div>
 </div>
